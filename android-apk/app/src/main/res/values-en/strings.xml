@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_favorites_short">Favorites</string>
+    <string name="shortcut_favorites_long">Open Favorites collection</string>
+    <string name="shortcut_add_short">Add Link</string>
+    <string name="shortcut_add_long">Save a new link</string>
+    <string name="shortcut_playlist_short">Playlist</string>
+    <string name="shortcut_playlist_long">Import YouTube playlist</string>
+</resources>

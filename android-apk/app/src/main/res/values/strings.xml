@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_favorites_short">المفضلة</string>
+    <string name="shortcut_favorites_long">فتح مجموعة المفضلة</string>
+    <string name="shortcut_add_short">إضافة رابط</string>
+    <string name="shortcut_add_long">حفظ رابط جديد</string>
+    <string name="shortcut_playlist_short">قائمة تشغيل</string>
+    <string name="shortcut_playlist_long">استيراد قائمة تشغيل يوتيوب</string>
+</resources>

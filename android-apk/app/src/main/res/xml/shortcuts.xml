@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_favorites"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_favorite"
+        android:shortcutShortLabel="@string/shortcut_favorites_short"
+        android:shortcutLongLabel="@string/shortcut_favorites_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sharelink.app"
+            android:targetClass="com.sharelink.app.MainActivity">
+            <extra android:name="amj_shortcut" android:value="favorites" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_add"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add"
+        android:shortcutShortLabel="@string/shortcut_add_short"
+        android:shortcutLongLabel="@string/shortcut_add_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sharelink.app"
+            android:targetClass="com.sharelink.app.MainActivity">
+            <extra android:name="amj_shortcut" android:value="add" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_playlist"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_playlist"
+        android:shortcutShortLabel="@string/shortcut_playlist_short"
+        android:shortcutLongLabel="@string/shortcut_playlist_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.sharelink.app"
+            android:targetClass="com.sharelink.app.MainActivity">
+            <extra android:name="amj_shortcut" android:value="playlist" />
+        </intent>
+    </shortcut>
+</shortcuts>

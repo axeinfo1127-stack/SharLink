@@ -1,0 +1,6 @@
+{
+  "name": "amj",
+  "description": "تطبيق amj لحفظ وتنظيم الروابط والمجموعات محلياً دون إنترنت مع دعم الصور المصغرة والنسخ الاحتياطي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
